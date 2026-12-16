@@ -1,0 +1,16 @@
+{
+  "headerId": 7,
+  "timestamp": "2026-12-16T10:00:00.00Z",
+  "version": "3.0.1",
+  "manufacturer": "acme",
+  "serialNumber": "amr-01",
+  "orderId": "order-44",
+  "orderUpdateId": 0,
+  "nodes": [
+    {"nodeId": "dock", "sequenceId": 0, "released": true, "actions": []},
+    {"nodeId": "aisle-3", "sequenceId": 2, "released": true, "actions": []}
+  ],
+  "edges": [
+    {"edgeId": "dock-aisle-3", "sequenceId": 1, "released": true, "maximumSpeed": 1.2, "actions": []}
+  ]
+}

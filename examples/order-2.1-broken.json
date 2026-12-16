@@ -1,0 +1,22 @@
+{
+  "headerId": 1,
+  "timestamp": "16/12/2026 10:00",
+  "version": "2.1.0",
+  "manufacturer": "acme",
+  "serialNumber": "amr-01",
+  "orderId": "order-43",
+  "orderUpdateId": 0,
+  "nodes": [
+    {"nodeId": "dock", "sequenceId": 0, "released": true, "actions": []},
+    {"nodeId": "aisle-3", "sequenceId": 3, "released": false, "actions": [
+      {"actionId": "pick-1", "actionType": "pick", "blockingType": "HARD"}
+    ]},
+    {"nodeId": "pack-out", "sequenceId": 4, "released": true, "actions": [
+      {"actionId": "pick-1", "actionType": "drop", "blockingType": "HARD"}
+    ]}
+  ],
+  "edges": [
+    {"edgeId": "dock-aisle-3", "sequenceId": 1, "released": true, "startNodeId": "dock", "endNodeId": "aisle-3", "maxSpeed": 1.2, "actions": []},
+    {"edgeId": "aisle-3-pack-out", "sequenceID": 3, "released": false, "startNodeId": "aisle-3", "endNodeId": "dock", "actions": []}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "headerId": 1,
+  "timestamp": "2026-12-16T10:00:00.00Z",
+  "version": "3.0.1",
+  "manufacturer": "acme",
+  "serialNumber": "amr-01",
+  "zoneSet": {
+    "mapId": "floor1",
+    "zoneSetId": "floor1-v3",
+    "zones": [
+      {"zoneId": "slow-near-dock", "zoneType": "SPEED_LIMIT", "maximumSpeed": 0.8,
+       "vertices": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 5}, {"x": 0, "y": 5}]},
+      {"zoneId": "door", "zoneType": "RELEASE", "releaseLossBehavior": "STOP",
+       "vertices": [{"x": 10, "y": 0}, {"x": 11, "y": 0}, {"x": 11, "y": 2}]}
+    ]
+  }
+}
