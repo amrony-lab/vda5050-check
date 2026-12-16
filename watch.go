@@ -11,7 +11,7 @@ import (
 
 	mqtt "github.com/eclipse/paho.mqtt.golang"
 
-	"github.com/vveliev/vda5050-check/check"
+	"github.com/amrony-lab/vda5050-check/check"
 )
 
 func runWatch(args []string, stdout, stderr io.Writer) int {

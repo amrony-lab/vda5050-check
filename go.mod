@@ -1,4 +1,4 @@
-module github.com/vveliev/vda5050-check
+module github.com/amrony-lab/vda5050-check
 
 go 1.25.0
 

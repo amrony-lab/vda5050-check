@@ -34,7 +34,7 @@ examples/order-2.1-broken.json (order 2.1): 7 error(s), 1 warning(s)
 With Go 1.25 or later:
 
 ```
-go install github.com/vveliev/vda5050-check@latest
+go install github.com/amrony-lab/vda5050-check@latest
 ```
 
 Or build from a checkout with `go build .`. The schemas are built into the
@@ -92,7 +92,7 @@ from `MQTT_PASSWORD`.
 ### In CI
 
 ```yaml
-- run: go install github.com/vveliev/vda5050-check@latest
+- run: go install github.com/amrony-lab/vda5050-check@latest
 - run: vda5050-check --quiet testdata/vda5050/*.json
 ```
 

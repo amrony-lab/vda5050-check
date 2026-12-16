@@ -11,7 +11,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vveliev/vda5050-check/check"
+	"github.com/amrony-lab/vda5050-check/check"
 )
 
 const usage = `vda5050-check checks VDA 5050 messages (orders, states, instant actions, ...).
